@@ -57,6 +57,17 @@ ros2 launch robot_rl rl_nav.launch.py mode:=train use_sim_time:=true
 ros2 launch robot_rl rl_nav.launch.py mode:=eval use_sim_time:=true
 ```
 
-## Kết quả & Báo cáo
+## Hình ảnh mô phỏng & Đánh giá
 
-Xem chi tiết tại [REPORT.md](REPORT.md) và các đồ thị đánh giá trong [plots/](plots/).
+### Mô phỏng Gazebo Classic 11 & RViz2
+| Gazebo (World + LiDAR Rays) | RViz2 (RobotModel + TF + LaserScan) |
+| :---: | :---: |
+| ![Gazebo Simulation](plots/gazebo_sim.jpg) | ![RViz2 Visualization](plots/rviz_sim.png) |
+
+### So sánh thuật toán tìm đường (A\* vs RRT\*)
+![So sánh A* vs RRT*](plots/planner_benchmark.png)
+
+### Đánh giá Reinforcement Learning (Q-table)
+![Đánh giá Q-table](plots/rl_qtable_eval.png)
+
+Xem báo cáo chi tiết tại [REPORT.md](REPORT.md).
