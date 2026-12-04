@@ -57,14 +57,6 @@ ros2 launch robot_rl rl_nav.launch.py mode:=train use_sim_time:=true
 ros2 launch robot_rl rl_nav.launch.py mode:=eval use_sim_time:=true
 ```
 
-## Kết quả & Đồ thị đánh giá
+## Kết quả & Báo cáo
 
-Xem chi tiết tại [REPORT.md](REPORT.md).
-
-### So sánh thuật toán tìm đường (A\* vs RRT\*)
-![So sánh A* vs RRT*](plots/planner_benchmark.png)
-
-### Đánh giá Reinforcement Learning (Q-table)
-![Đánh giá Q-table](plots/rl_qtable_eval.png)
-
-*(Bạn có thể chụp ảnh màn hình Gazebo/RViz2 lưu vào `plots/gazebo_sim.png`, `plots/rviz_slam.png` rồi chèn thêm vào đây.)*
+Xem chi tiết tại [REPORT.md](REPORT.md) và các đồ thị đánh giá trong [plots/](plots/).
